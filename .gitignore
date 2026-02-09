@@ -36,6 +36,15 @@ yarn-error.log*
 # vercel
 .vercel
 
+# presentation build artifacts
+/slide-images/
+*.pptx
+*.pdf
+generate_ppt.py
+images_to_pptx.py
+screenshot-slides.js
+slides.html
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
